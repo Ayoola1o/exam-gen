@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Exam GEN</title>
+</head>
+<body>
+  <h1>Welcome, Exam GEN</h1>
+
+  <label>Select Type:</label>
+  <select id="type">
+    <option value="obj">Objective</option>
+    <option value="The">Theory</option>
+  </select>
+
+  <h3>Metadata</h3>
+  <input id="classLevel" placeholder="Class Level" /><br/>
+  <input id="term" placeholder="Term" /><br/>
+  <input id="subject" placeholder="Subject" /><br/>
+  <h3>Or Upload File (.docx / .pdf)</h3>
+  <input type="file" id="file" />
+  <button onclick="uploadFile()">Upload & Convert</button>
+  <h3>Paste Questions</h3>
+  <textarea id="text" rows="10" cols="50"></textarea><br/>
+
+  <button onclick="process()">Convert</button>
+  <button onclick="download()">Download CSV</button>
+
+  <h3>Preview</h3>
+  <table border="1" id="table"></table>
+
+  <script src="/app.js"></script>
+</body>
+</html>
